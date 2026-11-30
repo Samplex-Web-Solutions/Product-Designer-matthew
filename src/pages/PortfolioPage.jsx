@@ -227,7 +227,7 @@ export default function PortfolioPage() {
       {/* Selected Work Section */}
       <section
         id="work"
-        className="max-w-5xl mx-auto px-6 py-20 border-t border-white/5"
+        className="max-w-6xl mx-auto px-6 py-20 border-t border-white/5"
       >
         <div className="grid md:grid-cols-12 gap-6 items-end mb-14">
           <div className="md:col-span-4 text-[11px] tracking-[0.2em] uppercase text-zinc-400">
@@ -324,7 +324,7 @@ export default function PortfolioPage() {
       {/* About Me Section */}
       <section
         id="about"
-        className="max-w-5xl mx-auto px-6 py-20 border-t border-white/5"
+        className="max-w-6xl mx-auto px-6 py-20 border-t border-white/5"
       >
         <div className="text-[11px] tracking-[0.2em] uppercase text-zinc-400 mb-4">
           — ABOUT ME
@@ -393,7 +393,7 @@ export default function PortfolioPage() {
       </section>
 
       {/* Testimonials Section */}
-      <section className="max-w-5xl mx-auto px-6 py-20 border-t border-white/5">
+      <section className="max-w-6xl mx-auto px-6 py-20 border-t border-white/5">
         <div className="grid md:grid-cols-12 gap-6 items-end mb-12">
           <div className="md:col-span-4 text-[11px] tracking-[0.2em] uppercase text-zinc-400">
             — TESTIMONIALS
@@ -443,7 +443,7 @@ export default function PortfolioPage() {
 
       {/* Burnt-Orange CTA Banner */}
       <section className="bg-[#d9530f] text-white py-20 px-6">
-        <div className="max-w-5xl mx-auto grid md:grid-cols-12 gap-8 items-center">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-12 gap-8 items-center">
           <div className="md:col-span-7">
             <p className="text-[11px] tracking-[0.2em] uppercase text-white/80 mb-4">
               — GET IN TOUCH
@@ -519,7 +519,7 @@ export default function PortfolioPage() {
 
       {/* Footer */}
       <footer className="bg-[#120c16] border-t border-white/10 py-8 px-6 text-xs text-zinc-400">
-        <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="h-8 w-8 rounded-full bg-white/10 flex items-center justify-center text-[11px] font-bold text-white">
               {PROFILE.initials}
