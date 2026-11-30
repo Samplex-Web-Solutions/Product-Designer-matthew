@@ -68,7 +68,7 @@ const PROFILE = {
   ctaText:
     "I'm always interested in meaningful products, thoughtful collaborations and opportunities to solve real problems through design.",
   email: "akinkunmi.mat@gmail.com",
-  whatsappNumber: "2348000000000",
+  whatsappNumber: "234707004563",
   linkedinUrl: "",
   xUrl: "",
 };
