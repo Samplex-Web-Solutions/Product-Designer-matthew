@@ -229,17 +229,16 @@ export default function PortfolioPage() {
         id="work"
         className="max-w-6xl mx-auto px-6 py-20 border-t border-white/5"
       >
-        <div className="grid md:grid-cols-12 gap-6 items-end md:items-center mb-14">
+        <div className="grid md:grid-cols-12  gap-6 mb-14">
           <div className="md:col-span-2 text-[11px] tracking-[0.2em] uppercase text-zinc-400">
             — SELECTED WORK
           </div>
-          <div className="md:col-span-8 text-left md:text-center ">
+          <div className="md:col-span-10 justify-self-end ">
             <h2 className="text-4xl sm:text-4xl font-sans font-bold tracking-tight">
               A selection of <span className="text-[#e85d04]">my work</span>
             </h2>
             <p className="text-zinc-400 mt-2 text-sm sm:text-base">
-              Exploring ideas, solving problems and designing meaningful digital
-              experiences.
+              Exploring ideas, solving problems and designing meaningful digital experiences.
             </p>
           </div>
         </div>
@@ -326,10 +325,10 @@ export default function PortfolioPage() {
         id="about"
         className="max-w-6xl mx-auto px-6 py-20 border-t border-white/5"
       >
-        <div className="text-[11px] tracking-[0.2em] uppercase text-zinc-400 mb-4">
+        <div className="text-[11px] tracking-[0.2em]  uppercase text-zinc-400 mb-4">
           — ABOUT ME
         </div>
-        <h2 className="text-4xl sm:text-4xl font-sans font-bold tracking-tight mb-12">
+        <h2 className="text-4xl sm:text-4xl  font-sans font-bold tracking-tight mb-12">
           A little <span className="text-[#e85d04]">about me</span>
         </h2>
 
@@ -398,7 +397,7 @@ export default function PortfolioPage() {
           <div className="md:col-span-2 text-[11px] tracking-[0.2em] uppercase text-zinc-400">
             — TESTIMONIALS
           </div>
-          <div className="md:col-span-8 text-left md:text-center">
+          <div className="md:col-span-10 justify-self-end">
             <h2 className="text-3xl sm:text-4xl font-sans font-bold tracking-tight">
               Words from people{" "}
               <span className="text-[#e85d04]">I&apos;ve worked with</span>
