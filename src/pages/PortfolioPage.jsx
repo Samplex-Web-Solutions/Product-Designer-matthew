@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { supabase } from "../lib/supabaseClient";
 import ContactWidget from "../components/ContactWidget";
-import { XMarkIcon } from "@heroicons/react/24/solid";
+import { ArrowLeftIcon, XMarkIcon } from "@heroicons/react/24/solid";
 import { ArrowUpRightIcon, ArrowRightIcon } from "@heroicons/react/24/solid";
 
 // Static portfolio details
@@ -180,7 +180,7 @@ export default function PortfolioPage() {
       </header>
 
       {/* Hero Section */}
-      <section className="max-w-5xl mx-auto px-6 pt-16 pb-24">
+      <section className="max-w-6xl mx-auto px-6 pt-16 pb-24">
         <div className="flex items-center gap-2 text-[11px] tracking-[0.22em] uppercase text-zinc-400 mb-6">
           <span className="h-2 w-2 rounded-full bg-[#e85d04]" />
           <span>{PROFILE.availability}</span>
@@ -296,7 +296,7 @@ export default function PortfolioPage() {
                       }}
                       className="text-white hover:text-[#e85d04] transition font-medium"
                     >
-                      View Case Study →
+                      View Case Study <ArrowRightIcon className="w-3 h-3 inline-block ml-1" />
                     </button>
 
                     {project.is_private ? (
@@ -307,9 +307,9 @@ export default function PortfolioPage() {
                           href={project.live_url}
                           target="_blank"
                           rel="noreferrer"
-                          className="text-zinc-300 hover:text-white transition"
+                          className="text-zinc-300 border flex items-center border-zinc-500 px-4 py-2  rounded-full hover:text-white transition"
                         >
-                          View Live ↗
+                          View Live  <ArrowUpRightIcon className="w-3 h-3 inline-block ml-2" />
                         </a>
                       )
                     )}
