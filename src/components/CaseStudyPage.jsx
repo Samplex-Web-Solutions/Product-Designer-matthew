@@ -669,7 +669,7 @@ export default function CaseStudyPage({ projectId, onBack }) {
       </footer>
 
       <ContactWidget
-        whatsappNumber="234707004563"
+        whatsappNumber="2347070045631"
         externalOpenSignal={widgetSignal}
       />
     </div>

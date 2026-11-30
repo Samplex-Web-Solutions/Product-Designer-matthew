@@ -68,7 +68,7 @@ const PROFILE = {
   ctaText:
     "I'm always interested in meaningful products, thoughtful collaborations and opportunities to solve real problems through design.",
   email: "akinkunmi.mat@gmail.com",
-  whatsappNumber: "234707004563",
+  whatsappNumber: "2347070045631",
   linkedinUrl: "",
   xUrl: "",
 };
@@ -229,11 +229,11 @@ export default function PortfolioPage() {
         id="work"
         className="max-w-6xl mx-auto px-6 py-20 border-t border-white/5"
       >
-        <div className="grid md:grid-cols-12 gap-6 items-end mb-14">
-          <div className="md:col-span-4 text-[11px] tracking-[0.2em] uppercase text-zinc-400">
+        <div className="grid md:grid-cols-12 gap-6  items-center mb-14">
+          <div className="md:col-span-2 text-[11px] tracking-[0.2em] uppercase text-zinc-400">
             — SELECTED WORK
           </div>
-          <div className="md:col-span-8">
+          <div className="md:col-span-8 text-center">
             <h2 className="text-4xl sm:text-5xl font-sans font-bold tracking-tight">
               A selection of <span className="text-[#e85d04]">my work</span>
             </h2>
