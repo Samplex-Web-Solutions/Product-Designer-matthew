@@ -501,7 +501,7 @@ export default function PortfolioPage() {
                     href={linkedinHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-full border border-white/30 bg-black/15 hover:bg-black/30 px-4 py-2 font-semibold transition"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-black/5 hover:bg-black/15 px-4 py-2 font-semibold transition"
                   >
                     <span>LINKEDIN</span>
                     <ArrowUpRightIcon className="w-3 h-3" />
@@ -515,7 +515,7 @@ export default function PortfolioPage() {
                     href={xHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-full border border-white/30 bg-black/15 hover:bg-black/30 px-4 py-2 font-semibold transition"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-black/5 hover:bg-black/15 px-4 py-2 font-semibold transition"
                   >
                     <span>X</span>
                     <ArrowUpRightIcon className="w-3 h-3" />
@@ -554,24 +554,6 @@ export default function PortfolioPage() {
             </div>
           </div>
 
-          <div className="flex gap-6">
-            <a href="#home" className="hover:text-white">
-              Home
-            </a>
-            <a href="#work" className="hover:text-white">
-              Work
-            </a>
-            <a href="#about" className="hover:text-white">
-              About
-            </a>
-            <button
-              type="button"
-              onClick={() => setWidgetSignal((n) => n + 1)}
-              className="hover:text-white"
-            >
-              Contact
-            </button>
-          </div>
 
           <div className="flex flex-col sm:items-end gap-1 text-[11px] text-zinc-500">
             <div>© 2026 {PROFILE.firstLine}. All rights reserved.</div>
