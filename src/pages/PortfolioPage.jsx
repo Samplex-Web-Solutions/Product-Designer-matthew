@@ -1,8 +1,15 @@
 import { useEffect, useState } from "react";
 import { supabase } from "../lib/supabaseClient";
 import ContactWidget from "../components/ContactWidget";
-import { ArrowLeftIcon, XMarkIcon } from "@heroicons/react/24/solid";
+import { XMarkIcon } from "@heroicons/react/24/solid";
 import { ArrowUpRightIcon, ArrowRightIcon } from "@heroicons/react/24/solid";
+
+function normalizeExternalUrl(url = "") {
+  const trimmed = url.trim();
+  if (!trimmed) return "";
+  if (/^https?:\/\//i.test(trimmed)) return trimmed;
+  return `https://${trimmed}`;
+}
 
 // Static portfolio details
 const PROFILE = {
@@ -69,8 +76,8 @@ const PROFILE = {
     "I'm always interested in meaningful products, thoughtful collaborations and opportunities to solve real problems through design.",
   email: "akinkunmi.mat@gmail.com",
   whatsappNumber: "2347070045631",
-  linkedinUrl: "",
-  xUrl: "",
+  linkedinUrl: "www.linkedin.com/in/matthew-akinkunmi-8b1bb5362",
+  xUrl: "https://x.com/marphyxUI",
 };
 
 export default function PortfolioPage() {
@@ -79,6 +86,9 @@ export default function PortfolioPage() {
   const [activeCaseStudy, setActiveCaseStudy] = useState(null);
   const [widgetSignal, setWidgetSignal] = useState(0);
   const [downloadingCv, setDownloadingCv] = useState(false);
+
+  const linkedinHref = normalizeExternalUrl(PROFILE.linkedinUrl);
+  const xHref = normalizeExternalUrl(PROFILE.xUrl);
 
   useEffect(() => {
     async function loadProjects() {
@@ -229,7 +239,7 @@ export default function PortfolioPage() {
         id="work"
         className="max-w-6xl mx-auto px-6 py-20 border-t border-white/5"
       >
-        <div className="grid md:grid-cols-12  gap-6 mb-14">
+        <div className="grid md:grid-cols-12 gap-6 mb-14">
           <div className="md:col-span-2 text-[11px] tracking-[0.2em] uppercase text-zinc-400">
             — SELECTED WORK
           </div>
@@ -238,7 +248,8 @@ export default function PortfolioPage() {
               A selection of <span className="text-[#e85d04]">my work</span>
             </h2>
             <p className="text-zinc-400 mt-2 text-sm sm:text-base">
-              Exploring ideas, solving problems and designing meaningful digital experiences.
+              Exploring ideas, solving problems and designing meaningful digital
+              experiences.
             </p>
           </div>
         </div>
@@ -295,7 +306,8 @@ export default function PortfolioPage() {
                       }}
                       className="text-white hover:text-[#e85d04] transition font-medium"
                     >
-                      View Case Study <ArrowRightIcon className="w-3 h-3 inline-block ml-1" />
+                      View Case Study{" "}
+                      <ArrowRightIcon className="w-3 h-3 inline-block ml-1" />
                     </button>
 
                     {project.is_private ? (
@@ -306,9 +318,10 @@ export default function PortfolioPage() {
                           href={project.live_url}
                           target="_blank"
                           rel="noreferrer"
-                          className="text-zinc-300 border flex items-center border-zinc-500 px-4 py-2  rounded-full hover:text-white transition"
+                          className="text-zinc-300 border flex items-center border-zinc-500 px-4 py-2 rounded-full hover:text-white transition"
                         >
-                          View Live  <ArrowUpRightIcon className="w-3 h-3 inline-block ml-2" />
+                          View Live{" "}
+                          <ArrowUpRightIcon className="w-3 h-3 inline-block ml-2" />
                         </a>
                       )
                     )}
@@ -325,10 +338,10 @@ export default function PortfolioPage() {
         id="about"
         className="max-w-6xl mx-auto px-6 py-20 border-t border-white/5"
       >
-        <div className="text-[11px] tracking-[0.2em]  uppercase text-zinc-400 mb-4">
+        <div className="text-[11px] tracking-[0.2em] uppercase text-zinc-400 mb-4">
           — ABOUT ME
         </div>
-        <h2 className="text-4xl sm:text-4xl  font-sans font-bold tracking-tight mb-12">
+        <h2 className="text-4xl sm:text-4xl font-sans font-bold tracking-tight mb-12">
           A little <span className="text-[#e85d04]">about me</span>
         </h2>
 
@@ -442,11 +455,11 @@ export default function PortfolioPage() {
 
       {/* Burnt-Orange CTA Banner */}
       <section className="bg-[#d9530f] text-white py-20 px-6">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-12 gap-8 items-center">
+        <p className="text-[11px] max-w-6xl mx-auto items-base tracking-[0.2em] uppercase text-white/80 mb-12">
+          — GET IN TOUCH
+        </p>
+        <div className="max-w-6xl mx-auto grid md:grid-cols-12 gap-8 items-base">
           <div className="md:col-span-7">
-            <p className="text-[11px] tracking-[0.2em] uppercase text-white/80 mb-4">
-              — GET IN TOUCH
-            </p>
             <h2 className="text-5xl sm:text-7xl font-sans font-bold tracking-tight leading-[0.98]">
               <span className="block">Have a product in</span>
               <span
@@ -481,34 +494,34 @@ export default function PortfolioPage() {
               </a>
             </div>
 
-            <div className="space-y-1 pt-1">
-              <p className="text-[10px] tracking-[0.2em] uppercase text-white/75">
-                SOCIAL PROFILES COMING SOON:
-              </p>
-              <div className="flex gap-4 text-xs uppercase tracking-wider text-white/90">
-                {PROFILE.linkedinUrl ? (
+            <div className="space-y-1 pt-2">
+              <div className="flex items-center gap-3 text-xs uppercase tracking-wider text-white">
+                {linkedinHref ? (
                   <a
-                    href={PROFILE.linkedinUrl}
+                    href={linkedinHref}
                     target="_blank"
-                    rel="noreferrer"
-                    className="hover:underline"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-white/30 bg-black/15 hover:bg-black/30 px-4 py-2 font-semibold transition"
                   >
-                    LINKEDIN
+                    <span>LINKEDIN</span>
+                    <ArrowUpRightIcon className="w-3 h-3" />
                   </a>
                 ) : (
-                  <span>LINKEDIN</span>
+                  <span className="opacity-70">LINKEDIN</span>
                 )}
-                {PROFILE.xUrl ? (
+
+                {xHref ? (
                   <a
-                    href={PROFILE.xUrl}
+                    href={xHref}
                     target="_blank"
-                    rel="noreferrer"
-                    className="hover:underline"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-white/30 bg-black/15 hover:bg-black/30 px-4 py-2 font-semibold transition"
                   >
-                    X
+                    <span>X</span>
+                    <ArrowUpRightIcon className="w-3 h-3" />
                   </a>
                 ) : (
-                  <span>X</span>
+                  <span className="opacity-70">X</span>
                 )}
               </div>
             </div>
@@ -521,7 +534,15 @@ export default function PortfolioPage() {
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <div className="h-8 w-8 rounded-full bg-white/10 flex items-center justify-center text-[11px] font-bold text-white">
-              {PROFILE.initials}
+              {PROFILE.avatarUrl ? (
+                <img
+                  src={PROFILE.avatarUrl}
+                  alt={PROFILE.fullName}
+                  className="h-full w-full rounded-full object-cover"
+                />
+              ) : (
+                PROFILE.initials
+              )}
             </div>
             <div>
               <div className="font-semibold text-[#e85d04]">
